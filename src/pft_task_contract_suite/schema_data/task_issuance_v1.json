@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://postfiat.dev/schemas/task-issuance/v1.json",
+  "title": "Post Fiat Task Issuance v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_family",
+    "schema_version",
+    "contract_id",
+    "created_at",
+    "producer",
+    "task_id",
+    "title",
+    "required_capabilities",
+    "deliverable_expectations",
+    "verification_expectations"
+  ],
+  "properties": {
+    "schema_family": {
+      "const": "task_issuance"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "producer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "required_capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "deliverable_expectations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manifest_schema_version",
+        "required_artifact_types"
+      ],
+      "properties": {
+        "manifest_schema_version": {
+          "const": "1.0"
+        },
+        "required_artifact_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "verification_expectations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict_schema_version",
+        "minimum_score"
+      ],
+      "properties": {
+        "verdict_schema_version": {
+          "const": "1.0"
+        },
+        "minimum_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

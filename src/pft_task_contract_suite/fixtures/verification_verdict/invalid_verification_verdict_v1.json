@@ -1,0 +1,12 @@
+{
+  "schema_family": "verification_verdict",
+  "schema_version": "1.0",
+  "contract_id": "contract-verdict-002",
+  "created_at": "2026-04-06T12:40:00Z",
+  "producer": "postfiat.verifier.prototype",
+  "task_id": "task-001",
+  "task_issuance_version": "1.0",
+  "deliverable_manifest_version": "1.0",
+  "status": "accepted",
+  "score": 1.2
+}

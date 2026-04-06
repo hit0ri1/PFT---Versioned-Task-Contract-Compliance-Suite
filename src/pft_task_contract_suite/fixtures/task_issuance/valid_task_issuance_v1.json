@@ -1,0 +1,23 @@
+{
+  "schema_family": "task_issuance",
+  "schema_version": "1.0",
+  "contract_id": "contract-task-001",
+  "created_at": "2026-04-06T12:00:00Z",
+  "producer": "postfiat.marketplace.prototype",
+  "task_id": "task-001",
+  "title": "Summarize validator health drift for epoch 4242",
+  "required_capabilities": [
+    "analysis",
+    "validator_health"
+  ],
+  "deliverable_expectations": {
+    "manifest_schema_version": "1.0",
+    "required_artifact_types": [
+      "report"
+    ]
+  },
+  "verification_expectations": {
+    "verdict_schema_version": "1.0",
+    "minimum_score": 0.8
+  }
+}

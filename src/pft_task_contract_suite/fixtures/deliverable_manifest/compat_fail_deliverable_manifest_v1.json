@@ -1,0 +1,18 @@
+{
+  "schema_family": "deliverable_manifest",
+  "schema_version": "1.0",
+  "contract_id": "contract-deliverable-003",
+  "created_at": "2026-04-06T12:31:00Z",
+  "producer": "postfiat.task-node.prototype",
+  "task_id": "task-001",
+  "task_issuance_version": "0.9",
+  "submitted_by_node_id": "node-007",
+  "artifacts": [
+    {
+      "artifact_id": "artifact-003",
+      "artifact_type": "report",
+      "uri": "ipfs://bafyreport003",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ]
+}

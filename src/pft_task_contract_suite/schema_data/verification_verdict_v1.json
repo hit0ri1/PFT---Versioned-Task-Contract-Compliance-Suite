@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://postfiat.dev/schemas/verification-verdict/v1.json",
+  "title": "Post Fiat Verification Verdict v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_family",
+    "schema_version",
+    "contract_id",
+    "created_at",
+    "producer",
+    "task_id",
+    "task_issuance_version",
+    "deliverable_manifest_version",
+    "status",
+    "score"
+  ],
+  "properties": {
+    "schema_family": {
+      "const": "verification_verdict"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "producer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_issuance_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "deliverable_manifest_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": ["pass", "fail"]
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_family": "task_issuance",
+  "schema_version": "1.0",
+  "contract_id": "contract-task-002",
+  "created_at": "not-a-datetime",
+  "producer": "postfiat.marketplace.prototype",
+  "task_id": "task-002",
+  "title": "Broken task payload",
+  "deliverable_expectations": {
+    "manifest_schema_version": "1.0",
+    "required_artifact_types": []
+  },
+  "verification_expectations": {
+    "verdict_schema_version": "1.0",
+    "minimum_score": 1.5
+  }
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pft-task-contract-suite"
+version = "0.1.0"
+description = "Versioned task contract and compliance prototype for Post Fiat."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+pft-contract = "pft_task_contract_suite.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pft_task_contract_suite = ["schema_data/*.json", "fixtures/**/*.json"]

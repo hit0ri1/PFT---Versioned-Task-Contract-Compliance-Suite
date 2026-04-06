@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://postfiat.dev/schemas/node-capability-declaration/v1.json",
+  "title": "Post Fiat Node Capability Declaration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_family",
+    "schema_version",
+    "contract_id",
+    "created_at",
+    "producer",
+    "node_id",
+    "supported_task_issuance_versions",
+    "capabilities",
+    "max_concurrent_tasks"
+  ],
+  "properties": {
+    "schema_family": {
+      "const": "node_capability_declaration"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "producer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "node_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "supported_task_issuance_versions": {
+      "type": "array",
+      "items": {
+        "const": "1.0"
+      },
+      "minItems": 1
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "max_concurrent_tasks": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

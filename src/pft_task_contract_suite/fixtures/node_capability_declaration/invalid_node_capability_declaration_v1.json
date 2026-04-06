@@ -1,0 +1,11 @@
+{
+  "schema_family": "node_capability_declaration",
+  "schema_version": "2.0",
+  "contract_id": "contract-node-002",
+  "created_at": "2026-04-06T12:05:00Z",
+  "producer": "postfiat.validator.prototype",
+  "node_id": "node-008",
+  "supported_task_issuance_versions": [],
+  "capabilities": [],
+  "max_concurrent_tasks": 0
+}
